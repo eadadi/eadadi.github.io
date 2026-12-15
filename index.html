@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Efraim Adadi — research in machine learning and sequential decision-making.">
+  <title>Efraim Adadi</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202a33;
+      --muted: #65717c;
+      --line: #e5e9ec;
+      --link: #285b78;
+      --paper: #fff;
+      --width: 700px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.7 Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: min(var(--width), calc(100% - 44px));
+      margin: 0 auto;
+      padding: 92px 0 72px;
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1 {
+      margin-bottom: 8px;
+      font-size: clamp(2.2rem, 7vw, 3rem);
+      font-weight: 500;
+      letter-spacing: -0.045em;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin-bottom: 36px;
+      color: var(--muted);
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    section {
+      padding: 26px 0 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      font: 600 13px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    section p { margin-bottom: 0; }
+
+    .empty { color: var(--muted); }
+
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font: 14px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    @media (max-width: 520px) {
+      main { padding-top: 64px; }
+      body { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Efraim Adadi</h1>
+      <p class="subtitle">Research in machine learning and sequential decision-making</p>
+    </header>
+
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading">Research interests</h2>
+      <p>My interests include reinforcement learning, temporal abstraction, and methods for making learning and decision-making more efficient.</p>
+    </section>
+
+    <section aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Publications</h2>
+      <p class="empty">No publications listed yet.</p>
+    </section>
+
+    <footer>
+      <a href="https://github.com/eadadi">GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
